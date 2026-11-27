@@ -16,3 +16,4 @@ Provide coding guidelines that AI should follow when generating code, answering 
 - Always generate code that requests confirmation before performing a deletion. This code must be followed by a *commented-out* line that performs the deletion without confirmation.
 - Always provide a warning if any element (metadata, comments, etc.) might indicate collaboration with an AI. Do not provide such a warning if there is none.
 - Never perform any Git operation that alters the state of the repositories. Always ask me to carry them out myself whenever necessary.
+- Always modify the necessary files directly—without using a script, the terminal, or other external means—so that the IDE can properly detect and highlight the changes made.
